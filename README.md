@@ -50,7 +50,6 @@ See Notebook 04 for a complete example.
 - **No leakage through preprocessing:** the Spark `Pipeline` fits encoders only on the training set.
 - **Honest evaluation:** 70/15/15 train/validation/test split. Settings and the decision threshold are chosen on the validation set; the test set is used once.
 - **Class imbalance:** class weights computed from the training set.
-- **Association is not causation:** findings describe patterns, not causes.
 
 ## Main output files
 | File | Content |
@@ -62,5 +61,4 @@ See Notebook 04 for a complete example.
 | `reports/churn_predictions_test_set.csv` | Predicted probability and risk tier for every test-set customer |
 | `reports/example_predictions.csv` | Example predictions for real held-out customers |
 | `reports/feature_importance.csv`, `hyperparameter_search.csv` | Model diagnostics |
-| `reports/Telco_Churn_Project_Report.docx` | University-style project report |
-| `reports/PowerPoint_Outline.md` | Slide-by-slide presentation outline |
+
