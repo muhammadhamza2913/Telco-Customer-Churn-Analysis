@@ -1,0 +1,63 @@
+feature,importance
+contract: Month-to-month,0.12365184374344441
+tenure_months,0.1117059654009882
+contract: Two year,0.09047634552939378
+total_charges,0.07091867135810183
+online_security: No,0.061339332591018876
+tech_support: No,0.05792818456516082
+internet_service: Fiber optic,0.05772574059218445
+dependents: No,0.05364450072271109
+dependents: Yes,0.050179519949877315
+monthly_charges,0.03497152311273177
+payment_method: Electronic check,0.02880106784685443
+contract: One year,0.021241494786482757
+online_backup: No,0.0200029268762266
+internet_service: DSL,0.018814996011245897
+streaming_tv: No internet service,0.0141020945167681
+online_security: Yes,0.013439706809550835
+tech_support: No internet service,0.010642280111260097
+device_protection: No internet service,0.010642105766209388
+tech_support: Yes,0.009709658070526745
+device_protection: No,0.009525144958128213
+partner: No,0.009220251878043225
+paperless_billing: Yes,0.008504474243866378
+online_backup: Yes,0.008356570339870606
+paperless_billing: No,0.007287060956541468
+partner: Yes,0.00645510431219458
+streaming_movies: No internet service,0.006292018178904512
+payment_method: Mailed check,0.0057224487408357875
+payment_method: Bank transfer (automatic),0.0051570712962503585
+multiple_lines: Yes,0.005148661208138915
+senior_citizen: No,0.005085447805686475
+online_security: No internet service,0.005060113988059024
+streaming_movies: Yes,0.004850499850671144
+payment_method: Credit card (automatic),0.004721307997270923
+gender: Male,0.004628481242703813
+internet_service: No,0.004588449916784828
+senior_citizen: Yes,0.004524628570751421
+streaming_tv: Yes,0.004480990675457056
+streaming_movies: No,0.004325130817742681
+gender: Female,0.004120779813225432
+device_protection: Yes,0.004051704392596008
+multiple_lines: No,0.0035300719199952424
+phone_service: No,0.0034535245180068604
+multiple_lines: No phone service,0.003442940285496384
+streaming_tv: No,0.003126791433139559
+phone_service: Yes,0.0022962097922589815
+online_backup: No internet service,0.0021061625066424437
+online_security: __unknown,0.0
+internet_service: __unknown,0.0
+phone_service: __unknown,0.0
+multiple_lines: __unknown,0.0
+senior_citizen: __unknown,0.0
+gender: __unknown,0.0
+partner: __unknown,0.0
+dependents: __unknown,0.0
+streaming_tv: __unknown,0.0
+tech_support: __unknown,0.0
+online_backup: __unknown,0.0
+device_protection: __unknown,0.0
+paperless_billing: __unknown,0.0
+contract: __unknown,0.0
+streaming_movies: __unknown,0.0
+payment_method: __unknown,0.0

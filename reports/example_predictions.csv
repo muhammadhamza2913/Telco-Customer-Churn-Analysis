@@ -1,0 +1,6 @@
+customer_id,contract,tenure_months,monthly_charges,actual,churn_probability,prediction
+4484-GLZOU,Month-to-month,52,105.05,Churned,0.7271,WILL LIKELY CHURN
+6017-PPLPX,Month-to-month,20,70.45,Churned,0.7608,WILL LIKELY CHURN
+1842-EZJMK,Month-to-month,50,103.7,Churned,0.5155,LIKELY TO STAY
+8751-EDEKA,Month-to-month,28,89.9,Stayed,0.6386,WILL LIKELY CHURN
+6439-LAJXL,Month-to-month,9,68.95,Stayed,0.3064,LIKELY TO STAY

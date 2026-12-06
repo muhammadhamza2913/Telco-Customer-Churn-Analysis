@@ -1,0 +1,82 @@
+{
+  "spark_version": "3.5.3",
+  "split": {
+    "train": 5036,
+    "validation": 984,
+    "test": 1023
+  },
+  "features": {
+    "categorical": [
+      "gender",
+      "senior_citizen",
+      "partner",
+      "dependents",
+      "phone_service",
+      "multiple_lines",
+      "internet_service",
+      "online_security",
+      "online_backup",
+      "device_protection",
+      "tech_support",
+      "streaming_tv",
+      "streaming_movies",
+      "contract",
+      "paperless_billing",
+      "payment_method"
+    ],
+    "numeric": [
+      "tenure_months",
+      "monthly_charges",
+      "total_charges"
+    ]
+  },
+  "excluded_for_leakage_or_identity": [
+    "customer_id",
+    "churn",
+    "churn_value (as feature)",
+    "churn_score",
+    "cltv",
+    "churn_reason",
+    "city",
+    "zip_code",
+    "latitude",
+    "longitude"
+  ],
+  "class_weights_from_training_set": {
+    "churn": 1.8805078416728902,
+    "stay": 0.6810927779280498
+  },
+  "best_hyperparameters": {
+    "numTrees": 50,
+    "maxDepth": 8
+  },
+  "validation_auc_of_best": 0.8754,
+  "chosen_threshold_selected_on_validation": 0.55,
+  "test_roc_auc": 0.85906489539236,
+  "test_pr_auc": 0.6751590428736465,
+  "baseline_accuracy_always_predict_stay": 0.7174975562072337,
+  "test_metrics": {
+    "default_threshold_0.5": {
+      "threshold": 0.5,
+      "tp": 224,
+      "fp": 159,
+      "fn": 65,
+      "tn": 575,
+      "accuracy": 0.7810361681329423,
+      "precision": 0.5848563968668408,
+      "recall": 0.7750865051903114,
+      "f1": 0.6666666666666666
+    },
+    "chosen_threshold_0.55": {
+      "threshold": 0.55,
+      "tp": 212,
+      "fp": 130,
+      "fn": 77,
+      "tn": 604,
+      "accuracy": 0.7976539589442815,
+      "precision": 0.6198830409356725,
+      "recall": 0.7335640138408305,
+      "f1": 0.6719492868462758
+    }
+  }
+}
