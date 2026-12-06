@@ -1,4 +1,4 @@
-# Telco Customer Churn Analysis Using Apache Spark, Spark SQL, Matplotlib, Seaborn and Machine Learning
+# Telco Customer Churn Analysis Using Apache Spark, Matplotlib, Seaborn and Machine Learning
 
 **Student:** Muhammad Hamza  |  **Course:** Artificial Intelligence & Data Science
 **Type:** Big Data Analytics, Data Visualization and Machine Learning
