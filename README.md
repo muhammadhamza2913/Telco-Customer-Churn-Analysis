@@ -2,7 +2,7 @@
 
 **Student:** Muhammad Hamza  |  **Course:** Artificial Intelligence & Data Science
 **Type:** Big Data Analytics, Data Visualization and Machine Learning
-**Dataset:** IBM Telco Customer Churn (7,043 customers; this IBM version has **33 columns**, not the 21 of the Kaggle "blastchar" version)
+**Dataset:** IBM Telco Customer Churn (7,043 customers; this IBM version has 33 columns)
 
 ## What the project does
 1. Loads and cleans the real dataset with **PySpark**.
